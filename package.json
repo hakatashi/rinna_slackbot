@@ -24,7 +24,7 @@
 		"@google-cloud/language": "^8.3.0",
 		"@google-cloud/pubsub": "^6.5.2",
 		"@huggingface/hub": "^2.18.1",
-		"@slack/web-api": "^8.8.0",
+		"@slack/web-api": "^8.10.0",
 		"async-mutex": "^0.5.0",
 		"dotenv": "^18.0.10",
 		"firebase-admin": "^14.6.0",
