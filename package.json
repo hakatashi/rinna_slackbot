@@ -21,7 +21,7 @@
 		"check:intro": "tsx scripts/checkIntroTokens.ts"
 	},
 	"dependencies": {
-		"@google-cloud/language": "^8.3.0",
+		"@google-cloud/language": "^8.3.1",
 		"@google-cloud/pubsub": "^6.5.2",
 		"@huggingface/hub": "^2.18.1",
 		"@slack/web-api": "^8.10.0",
